@@ -5,7 +5,7 @@ The report follows the shape of a professional audit report: an executive summar
 Use this structure exactly.
 
 ```markdown
-# Vibe check: <app name>
+# VibeCheck: <app name>
 
 ## Executive summary
 
@@ -72,7 +72,7 @@ Critical items should be fixed before the app is shared with anyone; high items 
 
 This is a static review of the code and its configuration. It isn't a penetration test, it can't see how your live hosting and database are configured, and a good score isn't a security certification. Treat it as an input to your own risk decisions. <One or two specific things to confirm outside the code.>
 
-<Only if the user provided an earlier Vibe check report for this app:>
+<Only if the user provided an earlier VibeCheck report for this app:>
 **Changes since the last review (<date of the earlier report>):** <table of earlier finding IDs with status: fixed, still open, or changed severity, plus any new findings.>
 ```
 

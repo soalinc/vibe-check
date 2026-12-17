@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Vibe check signal scanner.
+"""VibeCheck signal scanner.
 
 Read-only. Walks a repository and prints JSON with leads for each vector:
 stack inventory, and line-level signals with file, line and a masked excerpt.

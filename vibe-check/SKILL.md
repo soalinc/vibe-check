@@ -3,9 +3,9 @@ name: vibe-check
 description: Audits a codebase for enterprise readiness and returns a plain-language scorecard with a readiness score out of 100 and a result of passed, improvements recommended, or failed across ten vectors (login, permissions, secrets, code safety, environments, backups, concurrency, elasticity, audit trail, ownership). Use this whenever someone asks whether an app, prototype, internal tool, or vibe-coded project is safe, secure, production-ready, scalable, or ready to share with colleagues or clients, or asks for a security review, readiness check, or "vibe check" of a repo, even if they don't use those exact words.
 ---
 
-# Vibe check
+# VibeCheck
 
-Vibe check reviews a codebase and answers one question: is this app ready to be used by more people than the person who built it?
+VibeCheck reviews a codebase and answers one question: is this app ready to be used by more people than the person who built it?
 
 Apps built quickly with AI usually work. What they tend to miss is everything the builder never asked for: company sign-in, rules about who can see which records, keys kept out of the code, separate test and live versions, backups, a record of who did what, and a way to serve many people at once. The AI builds what it's asked for, and most builders only ask about the screens. This skill looks for exactly those gaps.
 
@@ -34,7 +34,7 @@ These protect the user and keep the review credible.
 
 4. **Decide the result.** Use the rules in `references/vectors.md`: any critical finding means the app failed, and any high finding means improvements are recommended. One open door matters more than eight strong walls, so a single critical finding decides the result however well the rest scores.
 
-5. **Record the scope.** Note the repository, the branch and commit (`git rev-parse --abbrev-ref HEAD` and `git rev-parse --short HEAD`, both read-only), and the date. The renderer adds the Vibe check version from the `VERSION` file next to this skill. If the user shares an earlier Vibe check report for the same app, compare against it and list what was fixed, what is still open, and what is new.
+5. **Record the scope.** Note the repository, the branch and commit (`git rev-parse --abbrev-ref HEAD` and `git rev-parse --short HEAD`, both read-only), and the date. The renderer adds the VibeCheck version from the `VERSION` file next to this skill. If the user shares an earlier VibeCheck report for the same app, compare against it and list what was fixed, what is still open, and what is new.
 
 6. **Write the report.** Follow `references/report-template.md` exactly. Save it as `vibe-check-report.md` in the location the user asked for, or in the current working folder if they didn't say. Don't write it inside the repo being reviewed unless the user asks, since that would change what was reviewed.
 

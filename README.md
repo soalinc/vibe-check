@@ -1,8 +1,8 @@
-# Vibe check
+# VibeCheck
 
 A Claude skill that reviews a codebase and tells you, in plain language, whether an app is ready to be used by more people than the person who built it.
 
-AI coding tools are very good at building what you ask for. Most people building an internal tool ask about the screens and the workflow, so that's what they get: a working front end and a database. What usually goes missing is everything nobody asked for, such as company sign-in, rules about who can see which records, keys kept out of the code, separate test and live versions, backups, and a way to serve many people at once. Vibe check looks for exactly those gaps.
+AI coding tools are very good at building what you ask for. Most people building an internal tool ask about the screens and the workflow, so that's what they get: a working front end and a database. What usually goes missing is everything nobody asked for, such as company sign-in, rules about who can see which records, keys kept out of the code, separate test and live versions, backups, and a way to serve many people at once. VibeCheck looks for exactly those gaps.
 
 It's written for the person who built the app and for the executive deciding whether to let it spread. Engineers get file and line references in an appendix.
 
@@ -53,7 +53,7 @@ Point Claude at a repository and ask, for example:
 
 ## How it works and what it won't do
 
-Vibe check is read-only. It never edits your code, installs packages, runs the app, or connects to a database. A small Python script (standard library only) collects signals such as keys in the code or tables without access rules, and Claude confirms each one by reading the code in context before scoring it. Secrets are always masked in the report.
+VibeCheck is read-only. It never edits your code, installs packages, runs the app, or connects to a database. A small Python script (standard library only) collects signals such as keys in the code or tables without access rules, and Claude confirms each one by reading the code in context before scoring it. Secrets are always masked in the report.
 
 It's a static review, not a penetration test. It can't see how your live hosting and database are configured, and a good score isn't a security certification. Treat it as a first check that tells you what to fix and when to bring in an engineer.
 
@@ -61,8 +61,8 @@ It's a static review, not a penetration test. It can't see how your live hosting
 
 Built by [Soal Labs](https://soallabs.com), a data and AI firm working with private capital.
 
-Every report states at the bottom that it was generated automatically by Vibe check. It isn't an assessment, audit, or certification by Soal Labs, and it comes with no warranty.
+Every report states at the bottom that it was generated automatically by VibeCheck. It isn't an assessment, audit, or certification by Soal Labs, and it comes with no warranty.
 
 ## License
 
-The code and instructions are released under the MIT License. The Geist fonts are under the SIL Open Font License. The Soal Labs name, logo, and other brand assets in `vibe-check/assets/brand/` are trademarks of Soal Labs and aren't covered by the MIT License; if you fork Vibe check, remove or replace them before distributing reports under another name.
+The code and instructions are released under the MIT License. The Geist fonts are under the SIL Open Font License. The Soal Labs name, logo, and other brand assets in `vibe-check/assets/brand/` are trademarks of Soal Labs and aren't covered by the MIT License; if you fork VibeCheck, remove or replace them before distributing reports under another name.

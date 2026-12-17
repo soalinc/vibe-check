@@ -1,4 +1,4 @@
-# Vibe check: deal-tracker
+# VibeCheck: deal-tracker
 
 ## Executive summary
 

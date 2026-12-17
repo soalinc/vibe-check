@@ -1,4 +1,4 @@
-# Vibe check: portfolio-reporting
+# VibeCheck: portfolio-reporting
 
 ## Executive summary
 
